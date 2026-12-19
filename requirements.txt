@@ -1,0 +1,13 @@
+# The notebooks run on Google Colab, which already has PyTorch, torchvision, scikit-learn, pandas and matplotlib.
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+pillow
+tqdm
+kagglehub
+torchmetrics[image]
+torch-fidelity
